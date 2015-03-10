@@ -1,2 +1,2 @@
-![USEC](https://raw.githubusercontent.com/usecforce/USEC_Main/master/.dev/Icons/usecLogo_20x20.png?token=AHkUGyM3QxYhK7YuWDiStPdTx2mxS7lNks5U_ag-wA%3D%3D)
+[[https://github.com/usecforce/USEC_General/wiki/usecLogo_20x20.png]]
 By Members of the [<abbr title="Unity Security Force">USEC</abbr>](http://www.usecforce.com/) - All contents owned by their respective Creators

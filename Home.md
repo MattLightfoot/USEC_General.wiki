@@ -10,8 +10,10 @@ All members are encouraged to:
  - Questions
 - Read **wiki** for:
  - Documentation
+ - Mission Making guides
 
 Wannabe collaborators are additionally encouraged to:
 - Consult **wiki** for:
+ - Guides
  - Guidelines
  - Ownership Policy

@@ -2,9 +2,9 @@
 
 - **[Home](https://github.com/usecforce/USEC_General/wiki)**
 - **Guidelines**
- - [Coding (Arma 3)](https://github.com/usecforce/USEC_General/wiki/Coding-Guidelines-(Arma-3))
- - [Release](https://github.com/usecforce/USEC_General/wiki/Release-Guidelines)
- - **Mission Making**
-   - [Introduction](https://github.com/usecforce/USEC_General/wiki/Mission-Making:-Introduction)
+  - [Coding (Arma 3)](https://github.com/usecforce/USEC_General/wiki/Coding-Guidelines-(Arma-3))
+  - [Release](https://github.com/usecforce/USEC_General/wiki/Release-Guidelines)
+  - **Mission Making**
+    - [Introduction](https://github.com/usecforce/USEC_General/wiki/Mission-Making:-Introduction)
 - **Ownership**
- - [Ownership Policy](https://github.com/usecforce/USEC_General/wiki/Ownership-Policy)
+  - [Ownership Policy](https://github.com/usecforce/USEC_General/wiki/Ownership-Policy)

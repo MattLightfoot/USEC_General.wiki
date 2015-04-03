@@ -1,2 +1,2 @@
 [[https://github.com/usecforce/USEC_General/wiki/usecLogo_20x20.png]]
-By Members of the [<abbr title="Unity Security Force">USEC</abbr>](http://www.usecforce.com/) - All contents owned by their respective Creators
+By Members of [<abbr title="Unity Security Force">USEC</abbr>](http://www.usecforce.com/) - All contents owned by their respective Creators

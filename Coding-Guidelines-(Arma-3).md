@@ -128,7 +128,7 @@ If you have a very specific function you need for something like recursion, it i
 `USEC_HelicopterEvents_fnc_setLock`
 ```
 /*
- * Author: D.Andersen, Jonpas
+ * Author: DaC, Jonpas
  *
  * Locks or unlocks the helicopter.
  *

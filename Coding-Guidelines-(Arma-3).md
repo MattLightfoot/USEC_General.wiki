@@ -113,30 +113,24 @@ Local variables should be "privatized" in most cases, to avoid unwanted namespac
 ---
 ### Functions
 
-Whenever possible, use BIS' function system instead of manually compiling script files. This makes it easier to debug things in-game.
+Whenever possible, use CBA's or BI's function system instead of manually compiling script files. This makes it easier to debug things in-game.
 
-All functions should include a comment at the top stating:
-
-- Author
-- Description
-- Arguments with description and type
-- Return Value
-
-If you have a very specific function you need for something like recursion, it is fine to use a local function.
-
-**Example:**  
-`USEC_HelicopterEvents_fnc_setLock`
+Every function should have a header of the following format:
 ```
 /*
- * Author: DaC, Jonpas
- *
- * Locks or unlocks the helicopter.
+ * Author: [Name of Author(s)]
+ * [Description]
  *
  * Arguments:
- * 0: Helicopter (Object)
- * 1: New Lock Status (String)
+ * 0: The first argument <STRING>
+ * 1: The second argument <OBJECT>
  *
  * Return Value:
- * None
+ * The return value <BOOL>
+ *
+ * Example:
+ * _bool = ["something", player] call USEC_Misc_fnc_example
  */
 ```
+
+If you have a very specific function you need for something like recursion, it is fine to use a local function.

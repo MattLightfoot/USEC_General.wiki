@@ -1,30 +1,30 @@
-*(Adapted from [Authentic Gameplay Modifications' Coding Guidelines](https://github.com/KoffeinFlummi/AGM/wiki/Coding-Guidelines))*
+*(Adapted from [ACE3's Coding Guidelines](http://ace3mod.com/wiki/development/coding-guidelines.html))*
 
 To make USEC's code nice and uniform, the following standards are to be applied to all USEC projects made for video game **Arma 3** by ***Bohemia Interactive***.  
 
 ---
 ### Indentation
 
-2 spaces for indentation.
+4 spaces for indentation.
 
 ```c++
 class Something: Or {
-..class Other {
-....foo = "bar";
-..};
+....class Other {
+........foo = "bar";
+....};
 };
 ```
 
 #### Reasoning
 
-Tabs can be tricky sometimes, especially when it comes to sharing code with others. Additionally, a lot of people tend to forget they're using tabs when they're aligning things after the first character, which causes things to fall apart when viewing the code at different tab lengths. Only 2 spaces because class structures can get quite deep, and 4 spaces would cause the code to take the entirety of your monitor.
+Tabs can be tricky sometimes, especially when it comes to sharing code with others. Additionally, a lot of people tend to forget they're using tabs when they're aligning things after the first character, which causes things to fall apart when viewing the code at different tab lengths.
 
 #### Setup
 
 **Notepad++**  
 Navigate to `Settings -> Preferences... -> Tab Settings` and change the settings accordingly.
 ```
-Tab size: 2
+Tab size: 4
 [x] Replace by space
 ```
 You may also use automatic TAB to Space function for formatting when the document has already been written using TABs, it will convert all leading TABs to Spaces as specified in the above settings.
@@ -48,8 +48,8 @@ Git merge doesn't function properly when merging an update on a file without new
 ---
 ### Braces
 
-- Opening bracket on the same line as keyword
-- Closing bracket in own line, same level of indentation as keyword
+- Opening brace on the same line as keyword
+- Closing brace in own line, same level of indentation as keyword
 
 **Yes:**
 ```c++
@@ -100,7 +100,7 @@ class Three {foo = 3;};
 
 #### Reasoning
 
-Putting the opening bracket in it's own line wastes a lot of space, and keeping the closing bracket on the same level as the keyword makes it easier to recognize what exactly the bracket closes.
+Putting the opening brace in it's own line wastes a lot of space, and keeping the closing brace on the same level as the keyword makes it easier to recognize what exactly the brace closes.
 
 ---
 ### Global Variables

@@ -54,9 +54,9 @@ Git merge doesn't function properly when merging an update on a file without new
 **Yes:**
 ```c++
 class Something: Or {
-  class Other {
-    foo = "bar";
-  };
+    class Other {
+        foo = "bar";
+    };
 };
 ```
 
@@ -64,29 +64,29 @@ class Something: Or {
 ```c++
 class Something : Or
 {
-  class Other
-  {
-    foo = "bar";
-  };
+    class Other
+    {
+        foo = "bar";
+    };
 };
 ```
 
 **No:**
 ```c++
 class Something : Or {
-  class Other {
-    foo = "bar";
+    class Other {
+        foo = "bar";
+        };
     };
-  };
 ```
 
 When using `if`/`else`, it is encouraged to put `else` on the same line as the closing bracket to save space:
 
 ```c++
 if (alive player) then {
-  player setDamage 1;
+    player setDamage 1;
 } else {
-  hint ":(";
+    hint ":(";
 };
 ```
 

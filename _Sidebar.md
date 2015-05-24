@@ -7,3 +7,5 @@
   - **Mission Making**
     - [Introduction](https://github.com/usecforce/USEC_General/wiki/Mission-Making:-Introduction)
 - [Ownership Policy](https://github.com/usecforce/USEC_General/wiki/Ownership-Policy)
+- **Story**
+  - [TBA]

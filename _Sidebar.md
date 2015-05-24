@@ -6,6 +6,6 @@
   - [Release](https://github.com/usecforce/USEC_General/wiki/Release-Guidelines)
   - **Mission Making**
     - [Introduction](https://github.com/usecforce/USEC_General/wiki/Mission-Making:-Introduction)
-- [Ownership Policy](https://github.com/usecforce/USEC_General/wiki/Ownership-Policy)
-- **Story**
+- [Ownership Policy](Ownership-Policy)
+- **[Story](https://github.com/usecforce/USEC_General/wiki/Story:-Overview)**
   - [TBA]
